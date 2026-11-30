@@ -37,10 +37,10 @@ menu:
     cmd: "uwsm-app helium-browser -- --profile-directory='School'"
   - key: "f"
     desc: File manager
-    cmd: "uwsm-app /usr/share/applications/nemo.desktop"
+    cmd: "uwsm-app /usr/share/applications/org.gnome.Nautilus.desktop"
   - key: "F"
     desc: File manager (alt)
-    cmd: "uwsm-app /usr/share/applications/org.gnome.Nautilus.desktop"
+    cmd: "uwsm-app /usr/share/applications/nemo.desktop"
   - key: "y"
     desc: File manager (Yazi)
     cmd: "uwsm-app /usr/share/applications/yazi.desktop"
