@@ -318,6 +318,7 @@ window-rule {
 
 /-window-rule {
     match app-id=r#"^helium"#
+    match app-id=r#"^dev.vencord.Vesktop$"#
     scroll-factor 0.33
 }
 
