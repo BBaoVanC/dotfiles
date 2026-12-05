@@ -318,6 +318,9 @@ window-rule {
 window-rule {
     match is-floating=true is-active=false
     opacity 0.85
+    shadow {
+        on
+    }
 }
 
 window-rule {
