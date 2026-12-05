@@ -324,13 +324,14 @@ window-rule {
 }
 
 window-rule {
-    match title=r#"^Picture in picture$"# // chromium
-    open-floating true
+    match is-floating=true is-active=false
+    opacity 0.85
 }
 
 window-rule {
-    match is-floating=true is-active=false
-    opacity 0.85
+    match title=r#"^Picture in picture$"# // chromium
+    open-floating true
+    opacity 1.00
 }
 
 // }}}
