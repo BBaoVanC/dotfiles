@@ -98,6 +98,7 @@ keep_dismissed_in_history = false
 # enable_daemon = true
 # show_app_name = true
 # show_actions = true
+layer = "top"
 
 [system.monitor]
 enabled = false
